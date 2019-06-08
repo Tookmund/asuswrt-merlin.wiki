@@ -1,5 +1,7 @@
 # How to build `asuswrt-merlin` on Debian-based distributions
 
+https://github.com/RMerl/asuswrt-merlin/wiki/Compiling-from-source-using-a-Debian-based-Linux-Distribution
+
 ## Introduction
 
 Welcome! This guide will show you how to compile `asuswrt-merlin` from source, with the final result being built firmware images that can be flashed to your router.
